@@ -1,5 +1,7 @@
 from sqlalchemy import Column,Integer,String,Text
-class note:
-    id=Column(Integer, primarykey=True)
-    title=Column(String, primarykey=True)
-    content=Column(Text, primarykey=True)
+from .database import Base
+class Note(Base):
+    __tablename__="notes"
+    id=Column(Integer, primary_key=True)
+    title=Column(String,nullable=False)
+    content=Column(Text,nullable=False)
