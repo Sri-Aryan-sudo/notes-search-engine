@@ -5,4 +5,6 @@ class CreateNote(BaseModel):
     title:str = Field(min_length=1,max_length=100)
     content:str = Field(min_length=1)
 
+
+
     
